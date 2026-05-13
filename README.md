@@ -1,4 +1,4 @@
-YZTA 2026 Veri Bilimi Hackathon Projesi
+Google Yapay Zeka ve Teknoloji Akademisi 2026 Veri Bilimi Hackathon Projesi
 Bu repo, YZTA 2026 kapsamında gerçekleştirdiğim veri analizi, görselleştirme ve modelleme çalışmalarını içermektedir.
 
 🚀 Proje Özeti
